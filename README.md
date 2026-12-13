@@ -1,4 +1,4 @@
-💻 TES — The Enigma Society
+## 💻 TES — The Enigma Society
 
 <p align="center">
   <img src="https://img.shields.io/badge/IIITM-Gwalior-blue?style=for-the-badge" />
@@ -17,26 +17,27 @@ Whether you are a beginner taking your first steps into programming or an experi
 
 ⸻
 
-🚀 What We Do
+## 🚀 What We Do
 
 * Organise technical workshops, sessions and interactive events.
 * Encourage open-source development and collaboration.
 * Explore emerging technologies, AI and software development.
 * Promote innovation, creativity and problem-solving.
 * Connect students with learning opportunities and experienced mentors.
+  
+## 👥 Our Teams
 
-👥 Our Teams
+| Team / Functional Area | What They Do |
+|---|---|
+| 💻 Technical | Develop projects and conduct technical sessions. |
+| 🎨 Design | Create posters and graphics. |
+| 📢 Operations | Coordinate events and manage logistics. |
 
 Our society brings together people with different skills and interests.
 
-Team / Functional Area	What They Do
-💻 Technical	Explore technologies, develop projects and conduct technical sessions.
-🎨 Design	Create posters, graphics and visual content for events.
-📢 Operations & Promotions	Coordinate events, manage logistics and spread awareness.
-
 Every team contributes towards making TES a collaborative and engaging community.
 
-📅 Events & Activities
+## 📅 Events & Activities
 
 Here are some of the activities and initiatives associated with TES.
 
@@ -48,7 +49,7 @@ Upcoming Workshops	New technical sessions and interactive learning experiences.	
 
 Follow our social media pages for announcements about upcoming events.
 
-🌱 How to Contribute
+## 🌱 How to Contribute
 
 You don’t need to be an expert to become part of the technology community!
 
@@ -63,7 +64,7 @@ Here are a few ways to get started:
 
 Every contribution matters — even your first one!
 
-🔗 Connect With Us
+## 🔗 Connect With Us
 
 | Platform| Link
 |
@@ -72,7 +73,7 @@ Every contribution matters — even your first one!
 |Instagram | - https://www.instagram.com/tes_iiitm/
 
 
-📊 Repository Activity
+## 📊 Repository Activity
 ### 🔄 Latest Repository Update
 
 <!-- LATEST-COMMIT-START -->
