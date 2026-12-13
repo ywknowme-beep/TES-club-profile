@@ -73,6 +73,11 @@ Every contribution matters — even your first one!
 
 
 📊 Repository Activity
+### 🔄 Latest Repository Update
+
+<!-- LATEST-COMMIT-START -->
+Waiting for the first automated update...
+<!-- LATEST-COMMIT-END -->
 
 This activity badge updates automatically as the repository receives commits.
 
