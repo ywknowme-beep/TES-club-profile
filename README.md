@@ -41,13 +41,15 @@ Every team contributes towards making TES a collaborative and engaging community
 
 Here are some of the activities and initiatives associated with TES.
 
-Event / Initiative	Description	Status
-Introduction to Open Source	Introduction to GitHub, open-source collaboration and first pull requests.	Conducted
-GET LOW LEVEL	Exploring systems programming and low-level development.	Conducted
-Tuesday Tech News	Weekly updates on technology, AI and open-source opportunities.	Ongoing
-Upcoming Workshops	New technical sessions and interactive learning experiences.	To be announced
+| Event / Initiative | Description | Status |
+|---|---|---|
+| Introduction to Open Source | Introduction to GitHub, open-source collaboration and first pull requests. | Conducted |
+| GET LOW LEVEL | Exploring systems programming and low-level development. | Conducted |
+| Tuesday Tech News | Weekly updates on technology, AI and open-source opportunities. | Ongoing |
+| Upcoming Workshops | New technical sessions and interactive learning experiences. | To be announced |
 
 Follow our social media pages for announcements about upcoming events.
+
 
 ## 🌱 How to Contribute
 
@@ -66,11 +68,10 @@ Every contribution matters — even your first one!
 
 ## 🔗 Connect With Us
 
-| Platform| Link
-|
-|--------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|LinkedIn | - https://www.linkedin.com/company/tes-the-enigma-society/
-|Instagram | - https://www.instagram.com/tes_iiitm/
+| Platform | Link |
+|---|---|
+| LinkedIn | [TES — The Enigma Society](https://www.linkedin.com/company/tes-the-enigma-society/) |
+| Instagram | [@tes_iiitm](https://www.instagram.com/tes_iiitm/) |
 
 
 ## 📊 Repository Activity
